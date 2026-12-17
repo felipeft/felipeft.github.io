@@ -1,5 +1,12 @@
 // English translations keyed by the original Portuguese copy.
 const englishCopy = {
+  "Em desenvolvimento": "In development",
+  "Modelo lógico normalizado · 12 entidades": "Normalised logical model · 12 entities",
+  "Diagrama lógico do ERP Hungry Foods com as relações entre clientes, pedidos, produtos e entregas": "Hungry Foods ERP logical diagram showing the relationships between customers, orders, products and deliveries",
+  "Estou modelando o banco de dados de um ERP para uma distribuidora fictícia de alimentos. O modelo separa pedidos e itens para preservar os preços e descontos de cada venda, mesmo quando o catálogo muda.": "I am designing an ERP database for a fictional food distributor. The model separates orders from line items to preserve the prices and discounts of each sale even when the catalogue changes.",
+  "Concluí o modelo conceitual com 9 entidades e 13 relacionamentos.": "I completed the conceptual model with 9 entities and 13 relationships.",
+  "O modelo lógico tem 12 relações, 68 atributos e 16 chaves estrangeiras. Revisei as 12 relações até a terceira forma normal (3FN).": "The logical model has 12 relations, 68 attributes and 16 foreign keys. I reviewed all 12 relations through third normal form (3NF).",
+  "A próxima etapa é definir os tipos de dados, as restrições e os valores padrão do modelo físico em PostgreSQL.": "The next step is to define data types, constraints and defaults for the physical model in PostgreSQL.",
   "Pular para o conteúdo": "Skip to content",
   "Início": "Home",
   "Sobre": "About",
